@@ -11,8 +11,8 @@
   "dependencies": {
     "@astrojs/svelte": "^7.1.0",
     "@repo/style-tokens": "workspace:*",
-    "astro": "^5.7.10",
-    "svelte": "^5.33.14",
+    "astro": "^6.1.6",
+    "svelte": "^5.53.5",
     "typescript": "^5.8.3"
   }
 }
