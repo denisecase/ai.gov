@@ -14,8 +14,8 @@
   "dependencies": {
     "@astrojs/svelte": "^7.0.13",
     "@repo/ui": "workspace:*",
-    "astro": "^5.7.10",
-    "svelte": "^5.28.2"
+    "astro": "^6.1.6",
+    "svelte": "^5.53.5"
   },
   "devDependencies": {
     "@csstools/postcss-global-data": "^3.0.0",
