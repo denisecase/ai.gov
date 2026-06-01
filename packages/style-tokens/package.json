@@ -19,6 +19,6 @@
     "@repo/vitest-config": "workspace:*",
     "@vitest/coverage-istanbul": "^3.0.7",
     "style-dictionary": "^4.4.0",
-    "vitest": "^3.0.7"
+    "vitest": "^4.1.0"
   }
 }
